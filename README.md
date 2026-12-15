@@ -97,12 +97,6 @@ Everything profiled for LogBrew is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
-
-Event-driven and webhook contracts.
-
-- [Logbrew Webhooks](https://apis.io/asyncapis/logbrew/logbrew-webhooks/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -166,12 +160,6 @@ Authentication, trust centre, and vulnerability disclosure.
 Published plans, tiers and prices.
 
 - [LogBrew Plans Pricing](https://apis.io/plans/logbrew/logbrew-plans-pricing/)
-
-#### Rate limits (1)
-
-Published request limits.
-
-- [LogBrew Rate Limits](https://apis.io/rate-limits/logbrew/logbrew-rate-limits/)
 
 #### FinOps (1)
 
