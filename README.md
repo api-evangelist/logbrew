@@ -66,7 +66,7 @@
 
 LogBrew provides agent‑first observability, offering error tracking, performance monitoring, crash reporting, log aggregation, tracing, and product analytics in a single platform. Developers can integrate via native SDKs or direct API calls, with a generous free tier and paid plans for teams. The service includes real‑time dashboards, alerting, and deep insights to help diagnose production issues quickly and improve product reliability.
 
-**Areas:** Observability · Logging · Monitoring · Analytics · ErrorTracking
+**Areas:** Observability · Logging · Monitoring · Analytics · Error Tracking
 
 ## LogBrew on APIs.io
 
@@ -97,22 +97,48 @@ Everything profiled for LogBrew is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Logbrew Webhooks](https://apis.io/asyncapis/logbrew/logbrew-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Logbrew Agentic Access](https://apis.io/agentic-access/logbrew/logbrew-agentic-access/)
+- [LogBrew Agentic Access](https://apis.io/agentic-access/logbrew/logbrew-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (66)
 
 The data models the API reads and writes.
 
+- [AccountInvitationResponse](https://apis.io/schemas/logbrew/logbrew-account-invitation-response/)
 - [AccountUsageResponse](https://apis.io/schemas/logbrew/logbrew-account-usage-response/)
+- [ActionInvestigationResponse](https://apis.io/schemas/logbrew/logbrew-action-investigation-response/)
+- [ActionPageResponse](https://apis.io/schemas/logbrew/logbrew-action-page-response/)
+- [AlertRuleResponse](https://apis.io/schemas/logbrew/logbrew-alert-rule-response/)
+- [BillingCatalogResponse](https://apis.io/schemas/logbrew/logbrew-billing-catalog-response/)
+- [BillingCheckoutRequest](https://apis.io/schemas/logbrew/logbrew-billing-checkout-request/)
+- [BillingOverviewResponse](https://apis.io/schemas/logbrew/logbrew-billing-overview-response/)
+- [BillingSessionResponse](https://apis.io/schemas/logbrew/logbrew-billing-session-response/)
+- [CreateAlertRuleRequest](https://apis.io/schemas/logbrew/logbrew-create-alert-rule-request/)
+- [CreatedWebhookResponse](https://apis.io/schemas/logbrew/logbrew-created-webhook-response/)
+- [DeploymentPageResponse](https://apis.io/schemas/logbrew/logbrew-deployment-page-response/)
+- [DeploymentResponse](https://apis.io/schemas/logbrew/logbrew-deployment-response/)
+- [FeedTicketResponse](https://apis.io/schemas/logbrew/logbrew-feed-ticket-response/)
+- [GrantList](https://apis.io/schemas/logbrew/logbrew-grant-list/)
+- [InboundFiltersResponse](https://apis.io/schemas/logbrew/logbrew-inbound-filters-response/)
 - [IssueCorrectionVerificationResponse](https://apis.io/schemas/logbrew/logbrew-issue-correction-verification-response/)
 - [IssueInvestigationResponse](https://apis.io/schemas/logbrew/logbrew-issue-investigation-response/)
+- [LegacyLogUsageResponse](https://apis.io/schemas/logbrew/logbrew-legacy-log-usage-response/)
+- [LogAttributeCatalogResponse](https://apis.io/schemas/logbrew/logbrew-log-attribute-catalog-response/)
+- [LogInvestigationResponse](https://apis.io/schemas/logbrew/logbrew-log-investigation-response/)
 - [MetricInvestigationResponse](https://apis.io/schemas/logbrew/logbrew-metric-investigation-response/)
-- [NativeIssueV5Response](https://apis.io/schemas/logbrew/logbrew-native-issue-v5-response/)
-- [SupportTicketResponse](https://apis.io/schemas/logbrew/logbrew-support-ticket-response/)
+- [NativeDebugArtifactChunkUploadResponse](https://apis.io/schemas/logbrew/logbrew-native-debug-artifact-chunk-upload-response/)
+- [NativeDebugArtifactSessionManifest](https://apis.io/schemas/logbrew/logbrew-native-debug-artifact-session-manifest/)
+- [NativeDebugArtifactSessionResponse](https://apis.io/schemas/logbrew/logbrew-native-debug-artifact-session-response/)
+- …and 41 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -126,19 +152,32 @@ Spectral rulesets for the provider's contracts.
 
 - [LogBrew API Rules](https://apis.io/rules/logbrew/logbrew-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Logbrew Authentication](https://apis.io/security/logbrew/logbrew-authentication/)
-- [Logbrew Domain Security](https://apis.io/security/logbrew/logbrew-domain-security/)
-- [Logbrew Vulnerability Disclosure](https://apis.io/security/logbrew/logbrew-vulnerability-disclosure/)
+- [LogBrew Authentication](https://apis.io/security/logbrew/logbrew-authentication/)
+- [LogBrew Domain Security](https://apis.io/security/logbrew/logbrew-domain-security/)
+- [LogBrew Trust Center](https://apis.io/security/logbrew/logbrew-trust-center/)
+- [LogBrew Vulnerability Disclosure](https://apis.io/security/logbrew/logbrew-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Logbrew Plans Pricing](https://apis.io/plans/logbrew/logbrew-plans-pricing/)
+- [LogBrew Plans Pricing](https://apis.io/plans/logbrew/logbrew-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [LogBrew Rate Limits](https://apis.io/rate-limits/logbrew/logbrew-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [LogBrew Finops](https://apis.io/finops/logbrew/logbrew-finops/)
 
 ## Where to find this API
 
@@ -152,49 +191,55 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://logbrew.co/en/contact)
 - [Changelog](https://logbrew.co/en/changelog)
 - [Security](https://logbrew.co/en/security)
+- [Compliance](https://logbrew.co/en/trust-center)
 - [Terms of service](https://logbrew.co/en/terms)
 - [Privacy policy](https://logbrew.co/en/privacy)
 - [GitHub](https://github.com/LogBrewCo)
+- [Status](https://status.logbrew.co/)
 
 ## API Evangelist rating
 
-**Kin Score 66.3** — strong · rubric 0.26.0 · scored 2026-11-02
+**Kin Score 65.8** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 65.7 |
-| Contract governance | 79.1 |
-| Operational transparency | 31.6 |
+| Discoverability | 83.9 |
+| Contract quality | 80.7 |
+| Contract governance | 22.0 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 63.6 |
-| Access clarity | 73.2 |
+| Access clarity | 83.0 |
 
-**Agent readiness 70.6** — agent-native
+**Agent readiness 57.9** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
-| Error Semantics | documented (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | yes |
 | Consent Identity | — |
-| Agent Card | conformant |
+| Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | verified |
+| Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
